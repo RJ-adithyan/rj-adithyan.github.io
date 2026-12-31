@@ -1,0 +1,4 @@
+Stockfish 19 browser builds, from the stockfish npm package, version 19.0.2.
+Source and build instructions: https://github.com/nmrugg/stockfish.js/tree/v19.0.2
+Exact browser release: https://github.com/nmrugg/stockfish.js/releases/tag/v19.0.2
+License: GNU GPL v3. See Stockfish-19-Copying.txt.
